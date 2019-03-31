@@ -12,6 +12,10 @@ The file structure for ZOBJs is made up of specific commands that execute data
 ***
 
 ### E7 Command Breakdown:
+Format:
+E7 00 00 00 00 00 00 00
+
+Start the display list
 
 ***
 
@@ -29,14 +33,36 @@ Format:
 ***
 
 ### FD Command Breakdown:
+Format:
+FD TT 00 00 BB XX XX XX
+
+| Byte | Description |
+| --- | --- |
+| TT | Texture Type |
+| BB | Texture Bank |
+| XX XX XX | Texture location in bank |
+
 
 ***
 
 ### FA Command Breakdown:
+Format:
+FA 00 00 00 RR GG BB AA
+
+| Byte | Description |
+| --- | --- |
+| RR | Red Value |
+| GG | Green Value |
+| BB | Blue Value |
+| AA | Alpha Value |
 
 ***
 
 ### DF Command Breakdown:
+Format:
+DF 00 00 00 00 00 00 00
+
+End the display list
 
 ***
 
